@@ -251,7 +251,7 @@
       <p class="sub">Also known as Langur Burja — a single-device board game, played with
         dice, for Android. Free to play, supported by advertising.</p>
       <p class="meta">
-        <b>Last updated:</b> 2 August 2026<br>
+        <b>Last updated:</b> 27 December 2026<br>
         <b>Application:</b> Jhandi Munda (Langur Burja)<br>
         <b>Package name:</b> <code>com.mobileappmentor.langur_burja</code><br>
         <b>Category:</b> Games → Board<br>
@@ -262,13 +262,12 @@
 
     <div class="callout">
       <p><b>The short version.</b> This game has no account, no login and no server of
-        its own. Everything you do in it — your players' names, your round history, your
-        settings and your unlocked styles — is stored only on your own device and is
-        never sent anywhere.</p>
+        its own. Your settings, your tokens and your unlocked styles are stored on your own
+        device and are never sent to us.</p>
       <p>The one exception is advertising. The game shows ads from Google AdMob, and
         the AdMob software collects information for that purpose, including your device's
-        advertising ID. That is the only data about you that leaves your phone, and it is
-        described in full below.</p>
+        advertising ID. It is described in full below. Android's own backup, if you use it, is described in
+        section 9.</p>
     </div>
 
     <h2>1. Who this policy covers</h2>
@@ -302,20 +301,7 @@
         </thead>
         <tbody>
           <tr>
-            <td>The name of the banker and your own name, as last used</td>
-            <td>So the app can pre-fill them the next time you set up a table, instead of asking you to type them again
-            </td>
-            <td class="no">No</td>
-          </tr>
-          <tr>
-            <td>Round history — up to the 200 most recent round results. Each entry holds the
-              player's name, the round number, the game mode, the dice that were rolled, what
-              was staked and returned, and the date and time the round was played.</td>
-            <td>The in-app history and statistics screens</td>
-            <td class="no">No</td>
-          </tr>
-          <tr>
-            <td>Settings — language, theme, sound, haptics, reduced motion, reminder on/off and reminder times</td>
+            <td>Settings — language, theme, screen orientation, sound, haptics, reduced motion, reminder on/off and reminder times</td>
             <td>To keep the app the way you set it</td>
             <td class="no">No</td>
           </tr>
@@ -325,8 +311,8 @@
             <td class="no">No</td>
           </tr>
           <tr>
-            <td>In-game token counters and timers — your bonus pot, when you last claimed a free bag, how many rewarded
-              videos you have watched today</td>
+            <td>Your token balance, when you last claimed free tokens, how often the app was opened, and how many ads
+              and rewarded videos were shown today</td>
             <td>To run the free-token economy and to apply the app's own limits on how many ads it will show you</td>
             <td class="no">No</td>
           </tr>
@@ -335,12 +321,10 @@
     </div>
 
     <div class="card">
-      <p style="margin:0"><b>Player names are personal to you, and they stay that way.</b>
-        They are typed by you, used only to label seats at a table on your own phone, and
-        written only to your device's own storage. Because the game is played by passing one
-        phone around, those names may be other people's — so it is worth being explicit: they
-        are never transmitted, never shared with advertisers, and never seen by the developer.
-        Nothing in the app requires a real name, and you are free to use nicknames.</p>
+      <p style="margin:0"><b>Player names and round history are no longer stored.</b>
+        Versions before 2.1.0 kept player names and past rounds on your device. Later versions
+        do not ask for names or keep a history, and they delete those old files from your device
+        after the update. They were never sent to us or to advertisers.</p>
     </div>
 
     <h3>Time zone</h3>
@@ -365,18 +349,15 @@
     <h2>4. Advertising — the data that does leave your device</h2>
     <p>
       The app is free and is paid for by advertising. It uses <b>Google AdMob</b> to show
-      two kinds of ad: full-screen ads between rounds, and rewarded videos that you choose
+      three kinds of ad: a banner at the table, full-screen ads between rounds, and rewarded videos that you choose
       to watch in exchange for in-game tokens or decorative items.
     </p>
     <p>
       Rewarded videos are never forced on you: the game is completely playable without
       ever watching one, and if you run out of tokens the game will always give you more
-      so that a round can finish. To be precise about what they do unlock — most of the
-      decorative items in the style collection (dice faces, table felts, backgrounds,
-      token art and celebrations) can only be obtained by watching a rewarded video. Six
-      items, one in every category, are free from the start, so no part of the game is
-      ever unavailable to you. Watching is always your choice, and you are told what you
-      will receive before the video begins.
+      so that a round can finish. You are told what you will
+      receive, such as extra free tokens, before a video begins, and watching is always your
+      choice.
     </p>
     <p>
       To select and measure those ads, Google's advertising software collects information
@@ -462,9 +443,8 @@
     </p>
     <p>
       <b>You can change your mind at any time.</b> Where a consent form applies to you, the
-      app shows an <b>“Ad privacy options”</b> row in the <b>About</b> panel — opened with
-      the ⓘ button on the bar at the bottom of the home screen — which reopens the same
-      form so you can review or withdraw your consent. That row is hidden for users outside
+      app shows an <b>“Ad privacy options”</b> button in <b>Settings</b>, under <b>Support</b>, which reopens the same
+      form so you can review or withdraw your consent. That button is hidden for users outside
       the regions where the form applies, because there would be nothing for it to open.
     </p>
     <p>
@@ -518,8 +498,7 @@
           </tr>
           <tr>
             <td><code>VIBRATE</code></td>
-            <td>Haptic feedback when dice land and tokens are collected. Can be turned off in the <b>Table feel</b>
-              panel on the home screen bar.</td>
+            <td>Haptic feedback when dice land and tokens are collected. Can be turned off in <b>Settings</b>.</td>
           </tr>
         </tbody>
       </table>
@@ -565,20 +544,16 @@
       it and can remove it at any time:
     </p>
     <ul>
-      <li><b>Clear your round history</b> — open the <b>History</b> deck on the home screen
-        and tap <b>Clear history</b>. Removes the stored round results and deliberately
-        leaves your names, settings and unlocked items alone.</li>
-      <li><b>Erase everything</b> — open the <b>About</b> panel with the ⓘ button on the
-        home screen bar and tap <b>Reset</b>. Deletes all locally stored data: names,
-        history, settings, unlocked items and token counters. This cannot be undone.</li>
+      <li><b>Erase everything</b> — in Android's settings, open <b>Apps → Jhandi Munda →
+        Storage</b> and clear the app's data. This removes your settings, tokens and unlocked
+        items. It cannot be undone.</li>
       <li><b>Uninstall the app</b> — removes all of its local data from your device.</li>
       <li><b>Advertising data</b> — reset or delete your advertising ID in Android's
         settings, as described in section 5. Requests about data already held by Google
         should be directed to Google using the links in section 4.</li>
     </ul>
     <p>
-      Round history is capped at the 200 most recent entries; older entries are discarded
-      automatically as you play. We hold no copy of anything, so there is nothing for us to
+      We hold no copy of anything, so there is nothing for us to
       delete on your behalf and no retention period on our side.
     </p>
     <p>
@@ -623,8 +598,7 @@
       <a href="mailto:&#112;&#114;&#97;&#115;&#105;&#115;&#104;&#115;&#104;&#97;&#114;&#109;&#97;&#52;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;">&#112;&#114;&#97;&#115;&#105;&#115;&#104;&#115;&#104;&#97;&#114;&#109;&#97;&#52;&#64;&#103;&#109;&#97;&#105;&#108;&#46;&#99;&#111;&#109;</a>
     </p>
     <p>
-      You can also reach us from inside the app: open the <b>About</b> panel with the ⓘ
-      button on the home screen bar and tap <b>Report a problem</b>.
+      The game's page on Google Play also shows how to contact us.
     </p>
 
     <footer>
