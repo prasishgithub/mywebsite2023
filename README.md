@@ -1,6 +1,6 @@
 # Welcome to my website
 
-This is the personal website of **Prasish Sharma** — Linux and network administration, Pokhara, Nepal.
+This is the personal website of **Prasish Sharma** — independent Flutter app developer, Pokhara, Nepal.
 
 Visit: **https://prasishsharma.com.np**
 
